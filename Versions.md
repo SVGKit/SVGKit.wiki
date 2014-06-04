@@ -6,7 +6,7 @@
 ## Releases
 
 * [v2.x](https://github.com/SVGKit/SVGKit/) - live development, latest fixes/features
-* [v1.2.0](https://github.com/SVGKit/SVGKit/tree/v1.2.0) - Release Notes LATEST PUBLIC RELEASE (June 2014)
+* [v1.2.0](https://github.com/SVGKit/SVGKit/tree/v1.2.0) - [[Release Notes|v1.2.0 Release Notes]] LATEST PUBLIC RELEASE (June 2014)
 * [v1.1.0](https://github.com/SVGKit/SVGKit/tree/v1.1.0) - (October 2013)
 * [v1.0](https://github.com/SVGKit/SVGKit/tree/v1.0) - (April 2013)
 
