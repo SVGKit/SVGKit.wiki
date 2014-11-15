@@ -1,5 +1,13 @@
 ### iOS apps (iPhone/iPad/iPod Touch)
 
+#### "Gumdrops * beats so sweet you're bound to get ill."
+* Download: https://itunes.apple.com/us/app/gumdrops-*-beats-so-sweet/id732635007?ls=1&mt=8
+* Screenshot:
+
+![Gumdrops Teaser Image](http://a5.mzstatic.com/us/r30/Purple5/v4/03/48/ac/0348ac75-bc56-9b9f-df72-01dba573e4f0/screen480x480.jpeg)
+* Uses SVGKit: All interface elements and icons are .svg and displayed via .UIImage
+* Status: LIVE
+
 #### "Teüna - A beautiful chromatic tuner"
 * Download: https://itunes.apple.com/us/app/teuna-beautiful-chromatic/id721133960?mt=8&ign-mpt=uo%3D4
 * Screenshot: ?
