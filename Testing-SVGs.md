@@ -19,10 +19,10 @@ If you find an image you want to test, or share for others to test, add it like 
 
 The preview images are "correct" versions - they show what the image SHOULD look like (with a correct SVG renderer).
 
-1 Open your image in Inkscape
-1 Shift-Ctrl-E (or File - Export as Bitmap)
-1 Use "Page" as the setting, and leave everything as defaults. Inkscape will get it right.
-1 Take the exported PNG and drag/drop it into Xcode, in the Demo-iOS project, in "Demo-Samples/Saved Bitmaps"
+1. Open your image in Inkscape
+1. Shift-Ctrl-E (or File - Export as Bitmap)
+1. Use "Page" as the setting, and leave everything as defaults. Inkscape will get it right.
+1. Take the exported PNG and drag/drop it into Xcode, in the Demo-iOS project, in "Demo-Samples/Saved Bitmaps"
 
 ...Demo-iOS will automatically find your PNG, if it has the exact same filename as your SVG (differing only in the file-extension).
 
