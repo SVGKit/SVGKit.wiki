@@ -1,5 +1,14 @@
+# SVGKit Wiki -- useful bits
 
-[[Apps-using-SVGKit]]
+## Example apps and SVGs
 
-[[Versions]]
-[[Wishlist]]
+* [[Apps-using-SVGKit]]
+* [[Testing-SVGs]]
+
+## Which version of SVG to use?
+
+* [[Versions]]
+
+## Ideas, wishes, etc
+
+* [[Wishlist]]
