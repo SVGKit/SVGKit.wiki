@@ -2,8 +2,6 @@
 
 #### "Giddyfingers™ - The official Giddyology creator"
 * Download: http://bit.ly/giddyfingersapp
-* Screenshot:
-![Giddyfingers Teaser Image](https://www.dropbox.com/s/rpxpo73r4h8asnd/SVG-Kit.png?dl=0)
 * Uses SVGKit: To render Giddy Icons! 
 * Status: LIVE
 
