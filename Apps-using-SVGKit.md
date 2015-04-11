@@ -1,5 +1,12 @@
 ### iOS apps (iPhone/iPad/iPod Touch)
 
+#### "Giddyfingers™ - The official Giddyology creator"
+* Download: http://bit.ly/giddyfingersapp
+* Screenshot:
+![Giddyfingers Teaser Image](https://www.dropbox.com/s/rpxpo73r4h8asnd/SVG-Kit.png?dl=0)
+* Uses SVGKit: To render Giddy Icons! 
+* Status: LIVE
+
 #### "Buzzy Bots - draw funny robot voices on your iPhone or iPad"
 * Download: https://itunes.apple.com/us/app/the-robot/id936654216?ls=1&mt=8
 * Screenshot:
