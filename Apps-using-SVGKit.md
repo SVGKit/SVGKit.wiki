@@ -38,6 +38,12 @@
 * Uses SVGKit: Interactive map of the building, every room tappable, with animated Route Finder
 * Status: LIVE
 
+#### "Route.nl (free Dutch app for hiking & cycling in The Netherlands, Belgium and Germany)"
+* Download: https://itunes.apple.com/nl/app/route.nl/id648322019?mt=8
+* Screenshot: ![Route.nl screenshot](http://a5.mzstatic.com/eu/r30/Purple3/v4/97/4f/9d/974f9d67-df52-40fd-e3d3-62c091441f66/screen322x572.jpeg)
+* Uses SVGKit: Uses the library in the turn-by-turn routing description and the interactive map view, to display several icons. 
+* Status: LIVE
+
 ### OS X apps
 
 (add yours!)
