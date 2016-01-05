@@ -44,6 +44,13 @@
 * Uses SVGKit: Uses the library in the turn-by-turn routing description and the interactive map view, to display several icons. 
 * Status: LIVE
 
+#### "Elie - Your next mobile photography assistant."
+* URL : http://elie.camera
+* Screenshot: ![screenshot](http://elie.camera/assets/images/scr_main_small.jpg)
+* Uses SVGKit: Almost all images are svg and displayed via .UIImage or SVGKFastImageView. 
+* Comment : Plenty of images are used. But surely, amazingly, dramatically reduced app capacity up to 14~15mb. Modifications or the update is very easy.
+* Status: LIVE
+
 ### OS X apps
 
 (add yours!)
