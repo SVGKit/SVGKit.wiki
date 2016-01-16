@@ -5,7 +5,7 @@
 * [[Apps-using-SVGKit]]
 * [[Testing-SVGs]]
 
-## Which version of SVG to use?
+## Which version of SVGKit to use?
 
 * [[Versions]]
 
