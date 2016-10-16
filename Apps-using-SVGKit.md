@@ -1,5 +1,15 @@
 ### iOS apps (iPhone/iPad/iPod Touch)
 
+#### "CAPC iPad app"
+ * Description: The Companion Animal Parasite Council (CAPC) - iPad app shows an up to date map of the US and pet parasite occurances. It provides push notifications when your pet might be in danger of catching a parasite and shows historical data to judge if your pet needs a shot when you travel. 
+ * URL: https://www.capcvet.org/expert-articles/educate-clients-with-the-capc-ipad-app/
+ * Screenshots:
+ 
+![screenshot](http://a1.mzstatic.com/us/r30/Purple6/v4/08/37/b4/0837b4df-df97-eef2-2778-ec0256940a29/screen480x480.jpeg)
+![screenshot](http://a5.mzstatic.com/us/r30/Purple/v4/90/7f/79/907f798c-3945-1620-9db7-13dcfb4c6374/screen480x480.jpeg)
+ * Uses SVGKit: All maps are drawn with SVGKit (Overview of US states & state details including counties - did you know that Texas is divided into 254 counties? I sure didn't) 
+ * Status: LIVE
+
 #### "Giddyfingers™ - The official Giddyology creator"
 * Download: http://bit.ly/giddyfingersapp
 * Uses SVGKit: To render Giddy Icons! 
