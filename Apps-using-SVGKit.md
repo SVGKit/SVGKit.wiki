@@ -61,6 +61,10 @@
 * Comment : Plenty of images are used. But surely, amazingly, dramatically reduced app capacity down to 14~15mb. Modifications or the update is very easy.
 * Status: LIVE
 
-### OS X apps
+### macOS apps
 
-(add yours!)
+#### "Thimble - Gesture-based shortcuts for mac design apps"
+* URL: https://thimblemac.com
+* Screenshot: ![thimble-screenshot](http://i.imgur.com/BVutitW.gif)
+* Uses SVGKit: I use [maddthesane's fork of SVGKit](https://github.com/MaddTheSane/SVGKit) for macOS support. The tool selection icons for certain apps are svgs, making use of SVGKLayer and shouldRasterize for animation performance. 
+* Status: In Beta.
