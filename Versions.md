@@ -1,12 +1,14 @@
+(PENDING)
 ## Which release to use?
 
 * The "best" build (most stable, most fixes, most features), use: [v2.x](https://github.com/SVGKit/SVGKit/)
-* The unchanging version, use: [v2.0.0](https://github.com/SVGKit/SVGKit/tree/v2.0.0) - (January 2016)
+* Latest "unchanging" version is v2.1.0, released October 2018): (https://github.com/SVGKit/SVGKit/tree/v2.1.0) - (October 2018)
 
 ## Releases
 
-* [v2.x](https://github.com/SVGKit/SVGKit/) - live development, latest fixes/features
+* [v3.x](https://github.com/SVGKit/SVGKit/) - live development, latest fixes/features
 * [v2.0.0](https://github.com/SVGKit/SVGKit/tree/2.0.0) - [Release Notes](https://github.com/SVGKit/SVGKit/releases/tag/2.0.0) LATEST UNCHANGING RELEASE (January 2016)
+* [v2.0.0](https://github.com/SVGKit/SVGKit/tree/2.0.0) - [Release Notes](https://github.com/SVGKit/SVGKit/releases/tag/2.0.0) [[Release Notes|]] (January 2016)
 * [v1.2.0](https://github.com/SVGKit/SVGKit/tree/v1.2.0) - [[Release Notes|v1.2.0 Release Notes]] (June 2014)
 * [v1.1.0](https://github.com/SVGKit/SVGKit/tree/v1.1.0) - (October 2013)
 * [v1.0](https://github.com/SVGKit/SVGKit/tree/v1.0) - (April 2013)
