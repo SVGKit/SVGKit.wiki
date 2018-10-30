@@ -1,8 +1,7 @@
-(PENDING)
 ## Which release to use?
 
-* The "best" build (most stable, most fixes, most features), use: [v2.x](https://github.com/SVGKit/SVGKit/)
-* Latest "unchanging" version is v2.1.0, released October 2018): (https://github.com/SVGKit/SVGKit/tree/2.1.0) - (October 2018)
+* Latest build (most stable, most fixes, most features), use: [v3.x](https://github.com/SVGKit/SVGKit/)
+* Latest (unchanging) release is v2.1.0 (October 2018): (https://github.com/SVGKit/SVGKit/tree/2.1.0)
 
 ## Releases
 
